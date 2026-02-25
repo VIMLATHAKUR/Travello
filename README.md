@@ -250,5 +250,4 @@ Step 6: Harden for deployment and scale (implemented with Docker + CI + metrics)
 Step 7: Session security + SMS OTP (implemented)
 Step 8: Redis-backed OTP/session/rate-limit storage (implemented)
 Step 9: Multi-device refresh-session revocation (implemented)
-
-If you want, we can continue with Step 10 and add payment webhook reconciliation + audit trails.
+Step 10 and add payment webhook reconciliation + audit trails.
